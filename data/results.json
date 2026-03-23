@@ -1,0 +1,1002 @@
+{
+  "captioning": {
+    "samples": 15,
+    "avg_similarity": 0.731,
+    "avg_latency_s": 3.31,
+    "by_type": {
+      "wafer_map": 0.7156,
+      "pcb_inspection": 0.7619
+    },
+    "details": [
+      {
+        "id": "img_000",
+        "type": "wafer_map",
+        "defect_type": "center_cluster",
+        "ground_truth": "Wafer map for Phoenix-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 84.79% (379/447 dies). FAB-A, Burn-In.",
+        "generated": "The image is a wafer map displaying the yield assessment for a semiconductor manufacturing process, specifically for a 7nm technology node. The map shows a defect pattern with a central cluster of red squares, indicating areas of low yield or defects, surrounded by green squares that represent functional die. The estimated yield is 84.8%, with 379 out of 447 die being functional. The concentrated defect pattern suggests potential root causes such as localized process variations, contamination during fabrication, or issues with the lithography step in the central region of the wafer.",
+        "similarity": 0.7509,
+        "latency_s": 4.42
+      },
+      {
+        "id": "img_001",
+        "type": "wafer_map",
+        "defect_type": "edge_ring",
+        "ground_truth": "Wafer map for Rembrandt-7nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 76.51%. FAB-C, Incoming Inspection.",
+        "generated": "The image is a wafer map depicting the quality assessment of a semiconductor wafer, specifically for a 7nm process node. The map shows a grid where green squares indicate good die and red squares represent defective die, with an overall yield of 76.5% (342 out of 447). The defect pattern suggests a significant concentration of defects in the edge ring area, which may indicate issues related to edge effects during processing, such as non-uniformity in etching or deposition. Potential root causes could include equipment misalignment or variations in material properties at the wafer's periphery.",
+        "similarity": 0.7277,
+        "latency_s": 3.69
+      },
+      {
+        "id": "img_002",
+        "type": "wafer_map",
+        "defect_type": "scratch",
+        "ground_truth": "Wafer map for Granite-5nm displaying a linear scratch defect from mechanical handling damage. Yield: 95.08%. FAB-A, Final Test.",
+        "generated": "The image is a wafer map indicating the quality assessment of semiconductor wafers, specifically for a 5nm process node. The map shows a defect pattern with a diagonal line of red squares, which typically indicates areas of scratches or physical damage on the wafer surface. The estimated yield is 95.1%, with 425 out of 447 die passing final test, suggesting a relatively high quality despite the observed defects. The root cause of the scratches could be attributed to handling during the manufacturing process or issues with the wafer fabrication equipment.",
+        "similarity": 0.7413,
+        "latency_s": 3.39
+      },
+      {
+        "id": "img_003",
+        "type": "wafer_map",
+        "defect_type": "random_scatter",
+        "ground_truth": "Wafer map for Strix-14nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 89.93%. FAB-B, Burn-In.",
+        "generated": "The image is a wafer map displaying the quality assessment of a semiconductor wafer, specifically for a 14nm process node. The map shows a random scatter of defects, indicated by the red squares, amidst predominantly green squares, which represent functional die. The estimated yield is 89.9%, with 402 out of 447 die passing inspection. The defect pattern suggests potential issues related to process variability or contamination during fabrication, which could be investigated further to identify root causes such as equipment malfunction or material inconsistencies.",
+        "similarity": 0.7221,
+        "latency_s": 2.83
+      },
+      {
+        "id": "img_004",
+        "type": "wafer_map",
+        "defect_type": "zone_failure",
+        "ground_truth": "Wafer map for Phoenix-7nm showing quadrant zone failure from possible reticle damage. Yield: 88.14%. FAB-C, Final Test.",
+        "generated": "The image is a wafer map indicating the quality assessment of semiconductor wafers, specifically for a 7nm process technology. The map displays a defect pattern where several zones are marked in red, indicating failures, while the majority of the areas are green, suggesting pass or functional regions. The estimated yield is 88.1%, with 394 out of 447 die passing final test criteria. The root cause of the zone failure could be attributed to localized process variations, such as issues in photolithography or etching, which may have affected the integrity of the critical dimensions in those specific areas.",
+        "similarity": 0.7264,
+        "latency_s": 3.48
+      },
+      {
+        "id": "img_005",
+        "type": "wafer_map",
+        "defect_type": "radial_pattern",
+        "ground_truth": "Wafer map for Rembrandt-7nm with radial spoke pattern from spin-process issues. Yield: 95.75%. FAB-A, Incoming Inspection.",
+        "generated": "The image is a wafer map displaying the results of an incoming inspection for a semiconductor fabrication process, specifically for a 7nm technology node. The map shows a radial pattern with green squares indicating good die and red squares representing defects. The estimated yield is 95.7%, with 428 out of 447 die being functional. The defect pattern suggests localized issues, potentially indicating problems such as contamination during processing or variations in the photolithography step, which could be the root cause of the observed defects.",
+        "similarity": 0.6516,
+        "latency_s": 2.76
+      },
+      {
+        "id": "img_006",
+        "type": "wafer_map",
+        "defect_type": "clean",
+        "ground_truth": "Clean wafer map for Strix-14nm with excellent yield and minimal fallout. Yield: 99.11%. FAB-A, Incoming Inspection.",
+        "generated": "The image is a wafer map indicating the quality assessment of a semiconductor wafer at a 14nm process node. The majority of the die are marked in green, indicating good quality, while a few die are highlighted in red, suggesting defects. The estimated yield is 99.1%, with 443 out of 447 die passing inspection. The defect pattern could indicate localized issues, potentially stemming from contamination during the fabrication process or variations in lithography, which should be investigated further to identify the root cause.",
+        "similarity": 0.6364,
+        "latency_s": 3.87
+      },
+      {
+        "id": "img_007",
+        "type": "wafer_map",
+        "defect_type": "half_moon",
+        "ground_truth": "Wafer map for Strix-14nm with half-moon edge defect from partial contaminant exposure. Yield: 89.71%. FAB-C, Incoming Inspection.",
+        "generated": "The image is a wafer map representing the quality assessment of semiconductor wafers, specifically for a 14nm process node. The map shows a yield of 89.7%, with 401 out of 447 die passing inspection, indicated by the green squares, while the red squares represent defective die. The defect pattern appears to be clustered in a half-moon shape, suggesting potential issues related to localized contamination or variations in the manufacturing process, such as non-uniformity in the deposition or etching steps. Further investigation into the specific areas of defect concentration is recommended to identify root causes and implement corrective actions.",
+        "similarity": 0.7097,
+        "latency_s": 2.98
+      },
+      {
+        "id": "img_008",
+        "type": "wafer_map",
+        "defect_type": "center_cluster",
+        "ground_truth": "Wafer map for Phoenix-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 83.45% (373/447 dies). FAB-C, Burn-In.",
+        "generated": "This image is a wafer map displaying the yield assessment of a semiconductor wafer, specifically for a 7nm process technology. The map indicates an overall yield of 83.4%, with 373 good die (green) out of 447 total die, while the red areas signify defective die. The defect pattern appears to be clustered in the center region of the wafer, which could suggest issues related to localized process variations or contamination during fabrication. Potential root causes may include equipment malfunction during critical steps, such as lithography or etching, or variations in material properties affecting the central die more than those at the edges.",
+        "similarity": 0.7602,
+        "latency_s": 3.89
+      },
+      {
+        "id": "img_009",
+        "type": "wafer_map",
+        "defect_type": "edge_ring",
+        "ground_truth": "Wafer map for Rembrandt-7nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 77.85%. FAB-B, Final Test.",
+        "generated": "The image is a wafer map displaying the yield of a semiconductor fabrication process, specifically for a 7nm technology node. The map shows a pattern where green squares indicate functional die and red squares represent defective die, with an overall yield of 77.9% (348 out of 447). The defect pattern appears to be concentrated around the edge ring, suggesting potential issues related to edge effects during processing, such as non-uniformity in etching or deposition. A possible root cause could be inadequate control of process parameters at the wafer's periphery, leading to variations in material properties or defects in the lithography step.",
+        "similarity": 0.7299,
+        "latency_s": 5.16
+      },
+      {
+        "id": "img_040",
+        "type": "pcb_inspection",
+        "defect_type": "solder_bridge",
+        "ground_truth": "PCB inspection showing a solder bridge defect \u2014 two adjacent pads connected by excess solder creating an unintended short circuit, typically from excessive solder paste or insufficient pad spacing.",
+        "generated": "The image is a PCB inspection map indicating a solder bridge defect. The highlighted area shows a bridge between two pads, which can lead to short circuits and compromised functionality. The presence of this defect suggests a potential yield loss, as it may require rework or replacement of the PCB. The root cause could be attributed to excessive solder application or inadequate spacing during the soldering process.",
+        "similarity": 0.8503,
+        "latency_s": 2.86
+      },
+      {
+        "id": "img_041",
+        "type": "pcb_inspection",
+        "defect_type": "missing_component",
+        "ground_truth": "PCB inspection with a missing component \u2014 an SMD footprint is empty where a part should be, indicating pick-and-place failure or component reel exhaustion.",
+        "generated": "This image is a PCB inspection map indicating a missing component defect. The grid layout shows a systematic arrangement of components, with one component highlighted in red to denote its absence. This defect could significantly impact the yield, as it suggests a failure in the assembly process, potentially leading to a quality assessment of below acceptable standards. The root cause may be attributed to issues such as improper pick-and-place machine calibration, component misalignment, or insufficient quality control during the assembly phase.",
+        "similarity": 0.7182,
+        "latency_s": 2.58
+      },
+      {
+        "id": "img_042",
+        "type": "pcb_inspection",
+        "defect_type": "tombstone",
+        "ground_truth": "PCB inspection showing a tombstoned component \u2014 one end of an SMD part lifted off the pad during reflow, caused by uneven thermal profiles or pad size mismatch.",
+        "generated": "The image is a PCB inspection map indicating a tombstone defect, where a component has lifted on one side during soldering, resulting in an improper placement. The defect is marked in red on the grid, which represents the layout of components on the PCB. This defect can significantly impact yield, as it may lead to intermittent connections or complete failure of the circuit. Potential root causes include insufficient solder paste application, improper reflow temperature profiles, or component orientation issues during assembly.",
+        "similarity": 0.7588,
+        "latency_s": 2.16
+      },
+      {
+        "id": "img_043",
+        "type": "pcb_inspection",
+        "defect_type": "cold_solder",
+        "ground_truth": "PCB inspection with a cold solder joint \u2014 the connection appears dull and grainy rather than smooth, indicating insufficient heat during soldering.",
+        "generated": "This image is a PCB inspection map, specifically labeled as PCB-05003, indicating a cold solder defect. The defect pattern shows a single gray circle among the yellow circles, which represent solder joints; this gray circle signifies a cold joint that may lead to poor electrical connectivity. The estimated yield is likely compromised due to this defect, as cold solder joints can result in intermittent connections or complete failure. The potential root cause could be insufficient heating during the soldering process, leading to inadequate melting of the solder material.",
+        "similarity": 0.7339,
+        "latency_s": 2.63
+      },
+      {
+        "id": "img_044",
+        "type": "pcb_inspection",
+        "defect_type": "trace_crack",
+        "ground_truth": "PCB inspection showing a trace crack \u2014 a copper trace is broken with a visible gap, caused by mechanical stress or thermal cycling.",
+        "generated": "The image is a PCB inspection map, specifically labeled as PCB-05004, indicating a trace crack defect. The defect is highlighted in red, showing a clear crack in one of the traces, which can lead to electrical failure or intermittent connectivity. Given the presence of this defect, the estimated yield would likely be reduced, potentially falling below acceptable quality thresholds depending on the criticality of the affected trace. The root cause could be attributed to mechanical stress during assembly or thermal cycling, necessitating a review of the manufacturing process and materials used.",
+        "similarity": 0.7482,
+        "latency_s": 2.9
+      }
+    ]
+  },
+  "vqa": {
+    "total_questions": 43,
+    "avg_similarity": 0.6732,
+    "avg_latency_s": 2.19,
+    "details": [
+      {
+        "image_id": "img_000",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a center cluster defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a cluster of red (defective) areas surrounded by green (non-defective) areas, indicating a localized defect pattern. This suggests potential issues with specific processing steps or equipment in that region of the wafer.",
+        "similarity": 0.7719,
+        "latency_s": 1.86
+      },
+      {
+        "image_id": "img_000",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 84.79% (379 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 84.8%.",
+        "similarity": 0.6567,
+        "latency_s": 1.53
+      },
+      {
+        "image_id": "img_000",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Photolithography focus issues or CMP non-uniformity at wafer center.",
+        "predicted": "The root cause of the defect indicated by the red areas in the yield map could be related to localized process variations, such as issues in photolithography, etching, or doping in specific regions of the wafer. Other potential causes might include contamination, equipment malfunction, or material defects affecting those specific die. Further investigation into the affected areas and process parameters would be necessary to identify the exact cause.",
+        "similarity": 0.5684,
+        "latency_s": 2.05
+      },
+      {
+        "image_id": "img_001",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a edge ring defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a clear edge ring defect, indicated by the red squares along the perimeter, while the central area is predominantly green, suggesting better quality. This pattern typically indicates issues related to the wafer's edge processing or contamination during fabrication.",
+        "similarity": 0.8153,
+        "latency_s": 2.05
+      },
+      {
+        "image_id": "img_001",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 76.51% (342 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 76.5%, with 342 good dies out of a total of 447.",
+        "similarity": 0.7915,
+        "latency_s": 1.35
+      },
+      {
+        "image_id": "img_001",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Edge exclusion zone contamination or spin-coat thickness variation.",
+        "predicted": "The defect pattern in the image, with a significant number of red (defective) areas concentrated in the edge ring, could indicate several potential root causes:\n\n1. **Contamination**: Particles or residues on the wafer surface during processing could lead to defects, particularly at the edges where handling occurs.\n\n2. **Equipment Calibration**: Misalignment or calibration issues with the lithography or etching equipment may affect edge performance more than the center.\n\n3. **Material Variability**: Variations in the semiconductor material properties at the edges compared to the center could contribute to defects.\n\n4. **Thermal Effects**: Uneven cooling or heating during processing could impact edge regions differently, leading to defects.\n\n5. **Process Parameters**: In",
+        "similarity": 0.4996,
+        "latency_s": 4.61
+      },
+      {
+        "image_id": "img_002",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a scratch defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a linear scratch, indicated by the red areas amidst the predominantly green squares. This suggests a localized defect affecting the yield in that specific region.",
+        "similarity": 0.799,
+        "latency_s": 1.44
+      },
+      {
+        "image_id": "img_002",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 95.08% (425 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 95.1%.",
+        "similarity": 0.6683,
+        "latency_s": 1.13
+      },
+      {
+        "image_id": "img_002",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Mechanical damage during wafer handling or transport robot misalignment.",
+        "predicted": "The root cause of the defect indicated by the red areas in the yield map could be related to issues during the manufacturing process, such as:\n\n1. **Contamination**: Particles or residues on the wafer surface leading to scratches.\n2. **Equipment Malfunction**: Improper calibration or maintenance of fabrication tools.\n3. **Material Defects**: Flaws in the semiconductor materials used.\n4. **Handling Errors**: Improper handling or transport of wafers leading to physical damage.\n\nFurther investigation into the specific areas and processes involved would be necessary to pinpoint the exact cause.",
+        "similarity": 0.5569,
+        "latency_s": 4.21
+      },
+      {
+        "image_id": "img_003",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a random scatter defect pattern.",
+        "predicted": "The defect pattern visible on the wafer is a random scatter pattern, as indicated by the distribution of red (defective) and green (non-defective) areas. This suggests that defects are not clustered but rather dispersed throughout the wafer, which is characteristic of random defects rather than systematic issues.",
+        "similarity": 0.8091,
+        "latency_s": 3.07
+      },
+      {
+        "image_id": "img_003",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 89.93% (402 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 89.9%, with 402 good dies out of 447 total dies.",
+        "similarity": 0.8332,
+        "latency_s": 1.23
+      },
+      {
+        "image_id": "img_003",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Particle contamination in cleanroom environment.",
+        "predicted": "The root cause of the defects indicated by the red squares in the image could be attributed to several factors, including:\n\n1. **Process Variability**: Inconsistencies in fabrication processes such as etching, doping, or deposition.\n2. **Material Quality**: Defects in the semiconductor materials used, such as impurities or defects in the crystal structure.\n3. **Equipment Calibration**: Misalignment or malfunction of manufacturing equipment leading to variations in the produced wafers.\n4. **Environmental Factors**: Contamination or fluctuations in temperature and humidity during the manufacturing process.\n5. **Design Issues**: Flaws in the circuit design that may lead to performance issues in specific areas of the wafer.\n\nA thorough investigation of these areas would be",
+        "similarity": 0.3367,
+        "latency_s": 3.15
+      },
+      {
+        "image_id": "img_004",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a zone failure defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a localized cluster of red squares, indicating a zone failure. This suggests that there may be a specific issue affecting a particular area of the wafer, leading to lower yield in that region.",
+        "similarity": 0.8093,
+        "latency_s": 1.69
+      },
+      {
+        "image_id": "img_004",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 88.14% (394 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 88.1%.",
+        "similarity": 0.6649,
+        "latency_s": 0.9
+      },
+      {
+        "image_id": "img_004",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Reticle damage, stepper alignment failure, or localized equipment malfunction.",
+        "predicted": "The root cause of the defect indicated by the red zones in the image could be related to issues such as process variation, contamination, equipment malfunction, or material defects during fabrication. Further investigation into specific zones and historical data would be necessary to pinpoint the exact cause.",
+        "similarity": 0.4373,
+        "latency_s": 1.64
+      },
+      {
+        "image_id": "img_005",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a radial pattern defect pattern.",
+        "predicted": "The defect pattern visible on the wafer is a radial pattern, indicated by the distribution of red (defective) and green (non-defective) squares. This suggests that defects are concentrated in specific areas rather than being uniformly distributed across the wafer.",
+        "similarity": 0.8029,
+        "latency_s": 1.88
+      },
+      {
+        "image_id": "img_005",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 95.75% (428 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 95.7%, calculated from 428 good dies out of a total of 447 dies.",
+        "similarity": 0.8087,
+        "latency_s": 1.18
+      },
+      {
+        "image_id": "img_005",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Spin-process issues or chuck contamination with rotational symmetry.",
+        "predicted": "The root cause of the defects indicated by the red squares in the radial pattern could be attributed to several factors, including:\n\n1. **Process Variability**: Inconsistent manufacturing processes leading to defects in specific areas.\n2. **Material Defects**: Issues with the semiconductor materials used, such as impurities or inconsistencies.\n3. **Equipment Malfunction**: Problems with the fabrication equipment that could affect specific regions of the wafer.\n4. **Contamination**: Presence of contaminants during the fabrication process that could lead to localized defects.\n5. **Design Issues**: Flaws in the design that may cause vulnerabilities in certain areas of the chip.\n\nFurther investigation would be needed to pinpoint the exact cause.",
+        "similarity": 0.4158,
+        "latency_s": 4.94
+      },
+      {
+        "image_id": "img_006",
+        "question": "Does this wafer have any defects?",
+        "ground_truth": "No, this is a clean wafer with minimal defect fallout.",
+        "predicted": "Yes, the wafer has defects, as indicated by the red squares in the image.",
+        "similarity": 0.6745,
+        "latency_s": 1.23
+      },
+      {
+        "image_id": "img_006",
+        "question": "What is the approximate yield?",
+        "ground_truth": "The yield is approximately 99.11%.",
+        "predicted": "The approximate yield is 99.1%, as indicated in the image.",
+        "similarity": 0.8695,
+        "latency_s": 1.33
+      },
+      {
+        "image_id": "img_007",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a half moon defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a clustered distribution of defects, indicated by the red squares among the predominantly green squares. This suggests localized issues rather than random defects, which could point to specific process or equipment problems during fabrication.",
+        "similarity": 0.6866,
+        "latency_s": 2.15
+      },
+      {
+        "image_id": "img_007",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 89.71% (401 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 89.7%.",
+        "similarity": 0.6519,
+        "latency_s": 1.23
+      },
+      {
+        "image_id": "img_007",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Partial wafer exposure to contaminant or edge chipping.",
+        "predicted": "The root cause of the defect indicated by the red areas in the wafer map could be related to several factors, including:\n\n1. **Process Variation**: Inconsistent manufacturing processes leading to defects in specific regions.\n2. **Material Quality**: Issues with the semiconductor materials used, such as impurities or defects in the silicon.\n3. **Equipment Malfunction**: Problems with the fabrication equipment that may affect specific areas of the wafer.\n4. **Contamination**: Foreign particles or contaminants affecting certain sections during processing.\n5. **Temperature or Environmental Control**: Inadequate control of temperature or humidity during fabrication.\n\nA detailed analysis of the specific conditions and processes used during fabrication would be necessary to pinpoint the exact cause.",
+        "similarity": 0.5381,
+        "latency_s": 3.89
+      },
+      {
+        "image_id": "img_008",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a center cluster defect pattern.",
+        "predicted": "The defect pattern visible on the wafer appears to be a cluster defect, indicated by the concentration of red squares in the center, suggesting localized issues affecting yield in that area.",
+        "similarity": 0.8023,
+        "latency_s": 1.84
+      },
+      {
+        "image_id": "img_008",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 83.45% (373 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 83.4%, with 373 good dies out of 447 total dies.",
+        "similarity": 0.8066,
+        "latency_s": 1.43
+      },
+      {
+        "image_id": "img_008",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Photolithography focus issues or CMP non-uniformity at wafer center.",
+        "predicted": "The root cause of the defect indicated by the red areas in the image could be related to several factors, including:\n\n1. **Process Variation**: Inconsistent manufacturing processes leading to defects in specific regions.\n2. **Equipment Malfunction**: Issues with the tools used in fabrication that may affect certain clusters.\n3. **Material Defects**: Variability in the semiconductor materials used, causing localized failures.\n4. **Contamination**: Presence of contaminants in specific areas during the fabrication process.\n5. **Thermal Issues**: Uneven temperature distribution during processing could lead to defects.\n\nA detailed investigation would be necessary to pinpoint the exact cause.",
+        "similarity": 0.5446,
+        "latency_s": 3.58
+      },
+      {
+        "image_id": "img_009",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a edge ring defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a ring-like distribution of defects, primarily concentrated around the edge, with a significant number of red (defective) areas compared to the green (non-defective) areas. This suggests a potential edge ring defect issue, which may be related to processing or handling at the wafer's periphery.",
+        "similarity": 0.8233,
+        "latency_s": 2.45
+      },
+      {
+        "image_id": "img_009",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 77.85% (348 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 77.9%, with 348 out of 447 die being good.",
+        "similarity": 0.807,
+        "latency_s": 1.44
+      },
+      {
+        "image_id": "img_009",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Edge exclusion zone contamination or spin-coat thickness variation.",
+        "predicted": "The defect pattern in the image, characterized by a higher concentration of red (defective) areas along the edge ring, suggests potential root causes such as:\n\n1. **Edge Effects**: Variations in processing conditions at the wafer edges compared to the center.\n2. **Contamination**: Possible contamination during processing or handling that affects edge regions more.\n3. **Equipment Calibration**: Misalignment or calibration issues with tools used for edge processing.\n4. **Material Variability**: Inconsistencies in materials used, particularly near the edges.\n\nFurther investigation into these areas would be necessary to pinpoint the exact cause.",
+        "similarity": 0.5006,
+        "latency_s": 2.94
+      },
+      {
+        "image_id": "img_010",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a scratch defect pattern.",
+        "predicted": "The defect pattern visible on the wafer indicates a linear scratch defect, as evidenced by the continuous red area disrupting the otherwise uniform green pattern. This suggests a localized issue affecting yield in that specific region.",
+        "similarity": 0.7702,
+        "latency_s": 1.49
+      },
+      {
+        "image_id": "img_010",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 94.18% (421 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 94.2%.",
+        "similarity": 0.6692,
+        "latency_s": 1.26
+      },
+      {
+        "image_id": "img_010",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Mechanical damage during wafer handling or transport robot misalignment.",
+        "predicted": "The root cause of the defect indicated by the scratch pattern could be related to handling or processing issues during fabrication. Potential causes include:\n\n1. **Mechanical Damage**: Scratches may occur during wafer transport or handling.\n2. **Contamination**: Foreign particles on the wafer surface could lead to scratches during processing.\n3. **Equipment Malfunction**: Issues with the tools used in the fabrication process may cause unintended damage.\n4. **Improper Cleaning**: Inadequate cleaning processes may leave residues that contribute to scratches.\n\nFurther investigation into the specific processing steps and handling protocols would be necessary to pinpoint the exact cause.",
+        "similarity": 0.5948,
+        "latency_s": 3.77
+      },
+      {
+        "image_id": "img_011",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a random scatter defect pattern.",
+        "predicted": "The defect pattern visible on the wafer is characterized by random scatter, as indicated by the distribution of red (defective) and green (non-defective) squares. This suggests that the defects are not localized but rather randomly distributed across the wafer.",
+        "similarity": 0.8104,
+        "latency_s": 2.35
+      },
+      {
+        "image_id": "img_011",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 88.37% (395 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 88.4%.",
+        "similarity": 0.6649,
+        "latency_s": 1.0
+      },
+      {
+        "image_id": "img_011",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Particle contamination in cleanroom environment.",
+        "predicted": "The root cause of the defects indicated by the red squares in the image could be attributed to several factors, including:\n\n1. **Process Variability**: Inconsistencies in the fabrication process, such as variations in temperature, pressure, or chemical concentrations.\n2. **Material Defects**: Issues with the semiconductor materials used, such as impurities or defects in the crystal structure.\n3. **Equipment Malfunction**: Problems with the manufacturing equipment, leading to improper processing of wafers.\n4. **Contamination**: Presence of contaminants during the fabrication process that could affect yield.\n5. **Design Issues**: Flaws in the circuit design that may lead to performance issues in certain areas.\n\nA thorough investigation would be necessary to pinpoint the",
+        "similarity": 0.3432,
+        "latency_s": 3.51
+      },
+      {
+        "image_id": "img_012",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a zone failure defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a localized area of red (defective) spots within a predominantly green (non-defective) region. This suggests a zone failure, indicating that the defects are concentrated in a specific area rather than being randomly distributed across the wafer.",
+        "similarity": 0.7814,
+        "latency_s": 1.91
+      },
+      {
+        "image_id": "img_012",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 83.89% (375 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 83.9%.",
+        "similarity": 0.6748,
+        "latency_s": 1.3
+      },
+      {
+        "image_id": "img_012",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Reticle damage, stepper alignment failure, or localized equipment malfunction.",
+        "predicted": "The root cause of the defect indicated by the red zones in the wafer map could be related to localized process variations, contamination, equipment malfunction, or material inconsistencies during fabrication. Further investigation into the specific areas of failure and the associated process parameters would be necessary to identify the exact cause.",
+        "similarity": 0.4194,
+        "latency_s": 2.97
+      },
+      {
+        "image_id": "img_013",
+        "question": "What type of defect pattern is visible on this wafer?",
+        "ground_truth": "The wafer shows a radial pattern defect pattern.",
+        "predicted": "The defect pattern visible on the wafer shows a radial distribution of defects, indicated by the red squares among the predominantly green squares. This suggests that the defects may be concentrated towards the outer regions of the wafer, which could indicate issues related to processing or handling in those areas.",
+        "similarity": 0.7929,
+        "latency_s": 2.39
+      },
+      {
+        "image_id": "img_013",
+        "question": "What is the yield of this wafer?",
+        "ground_truth": "The yield is 95.75% (428 good out of 447 total dies).",
+        "predicted": "The yield of the wafer is 95.7%.",
+        "similarity": 0.6451,
+        "latency_s": 1.13
+      },
+      {
+        "image_id": "img_013",
+        "question": "What could be the root cause of this defect?",
+        "ground_truth": "Spin-process issues or chuck contamination with rotational symmetry.",
+        "predicted": "The root cause of the defects indicated by the red squares in the radial pattern could be attributed to several factors, including:\n\n1. **Process Variability**: Inconsistencies in the fabrication process, such as temperature fluctuations or variations in material quality.\n2. **Equipment Malfunction**: Issues with the manufacturing equipment, such as misalignment or calibration errors.\n3. **Contamination**: Presence of foreign particles or contaminants during the fabrication process.\n4. **Design Flaws**: Issues related to the design of the semiconductor that may lead to performance inconsistencies.\n5. **Material Defects**: Defects in the raw materials used in the semiconductor fabrication.\n\nA detailed analysis of the specific manufacturing conditions and processes would be necessary to pinpoint",
+        "similarity": 0.4374,
+        "latency_s": 4.61
+      },
+      {
+        "image_id": "img_014",
+        "question": "Does this wafer have any defects?",
+        "ground_truth": "No, this is a clean wafer with minimal defect fallout.",
+        "predicted": "Yes, the wafer has defects, as indicated by the red squares in the image.",
+        "similarity": 0.6745,
+        "latency_s": 1.31
+      },
+      {
+        "image_id": "img_014",
+        "question": "What is the approximate yield?",
+        "ground_truth": "The yield is approximately 97.76%.",
+        "predicted": "The approximate yield is 97.8%.",
+        "similarity": 0.9207,
+        "latency_s": 1.61
+      }
+    ]
+  },
+  "classification": {
+    "total": 20,
+    "accuracy": 1.0,
+    "avg_latency_s": 0.98,
+    "per_class": {
+      "center_cluster": 1.0,
+      "edge_ring": 1.0,
+      "scratch": 1.0,
+      "random_scatter": 1.0,
+      "zone_failure": 1.0,
+      "radial_pattern": 1.0,
+      "clean": 1.0,
+      "half_moon": 1.0,
+      "solder_bridge": 1.0,
+      "missing_component": 1.0,
+      "tombstone": 1.0,
+      "cold_solder": 1.0
+    },
+    "details": [
+      {
+        "id": "img_000",
+        "type": "wafer_map",
+        "true_class": "center_cluster",
+        "predicted_class": "center_cluster",
+        "raw_prediction": "center_cluster",
+        "correct": true,
+        "latency_s": 1.12
+      },
+      {
+        "id": "img_001",
+        "type": "wafer_map",
+        "true_class": "edge_ring",
+        "predicted_class": "edge_ring",
+        "raw_prediction": "edge_ring",
+        "correct": true,
+        "latency_s": 0.82
+      },
+      {
+        "id": "img_002",
+        "type": "wafer_map",
+        "true_class": "scratch",
+        "predicted_class": "scratch",
+        "raw_prediction": "scratch",
+        "correct": true,
+        "latency_s": 0.93
+      },
+      {
+        "id": "img_003",
+        "type": "wafer_map",
+        "true_class": "random_scatter",
+        "predicted_class": "random_scatter",
+        "raw_prediction": "random_scatter",
+        "correct": true,
+        "latency_s": 0.91
+      },
+      {
+        "id": "img_004",
+        "type": "wafer_map",
+        "true_class": "zone_failure",
+        "predicted_class": "zone_failure",
+        "raw_prediction": "zone_failure",
+        "correct": true,
+        "latency_s": 1.02
+      },
+      {
+        "id": "img_005",
+        "type": "wafer_map",
+        "true_class": "radial_pattern",
+        "predicted_class": "radial_pattern",
+        "raw_prediction": "radial_pattern",
+        "correct": true,
+        "latency_s": 0.92
+      },
+      {
+        "id": "img_006",
+        "type": "wafer_map",
+        "true_class": "clean",
+        "predicted_class": "clean",
+        "raw_prediction": "clean",
+        "correct": true,
+        "latency_s": 1.02
+      },
+      {
+        "id": "img_007",
+        "type": "wafer_map",
+        "true_class": "half_moon",
+        "predicted_class": "half_moon",
+        "raw_prediction": "half_moon",
+        "correct": true,
+        "latency_s": 1.03
+      },
+      {
+        "id": "img_008",
+        "type": "wafer_map",
+        "true_class": "center_cluster",
+        "predicted_class": "center_cluster",
+        "raw_prediction": "center_cluster",
+        "correct": true,
+        "latency_s": 0.89
+      },
+      {
+        "id": "img_009",
+        "type": "wafer_map",
+        "true_class": "edge_ring",
+        "predicted_class": "edge_ring",
+        "raw_prediction": "edge_ring",
+        "correct": true,
+        "latency_s": 0.85
+      },
+      {
+        "id": "img_010",
+        "type": "wafer_map",
+        "true_class": "scratch",
+        "predicted_class": "scratch",
+        "raw_prediction": "scratch",
+        "correct": true,
+        "latency_s": 0.92
+      },
+      {
+        "id": "img_011",
+        "type": "wafer_map",
+        "true_class": "random_scatter",
+        "predicted_class": "random_scatter",
+        "raw_prediction": "random_scatter",
+        "correct": true,
+        "latency_s": 0.82
+      },
+      {
+        "id": "img_012",
+        "type": "wafer_map",
+        "true_class": "zone_failure",
+        "predicted_class": "zone_failure",
+        "raw_prediction": "zone_failure",
+        "correct": true,
+        "latency_s": 0.92
+      },
+      {
+        "id": "img_013",
+        "type": "wafer_map",
+        "true_class": "radial_pattern",
+        "predicted_class": "radial_pattern",
+        "raw_prediction": "radial_pattern",
+        "correct": true,
+        "latency_s": 0.92
+      },
+      {
+        "id": "img_014",
+        "type": "wafer_map",
+        "true_class": "clean",
+        "predicted_class": "clean",
+        "raw_prediction": "clean",
+        "correct": true,
+        "latency_s": 0.95
+      },
+      {
+        "id": "img_015",
+        "type": "wafer_map",
+        "true_class": "half_moon",
+        "predicted_class": "half_moon",
+        "raw_prediction": "half_moon",
+        "correct": true,
+        "latency_s": 1.2
+      },
+      {
+        "id": "img_040",
+        "type": "pcb_inspection",
+        "true_class": "solder_bridge",
+        "predicted_class": "solder_bridge",
+        "raw_prediction": "solder_bridge",
+        "correct": true,
+        "latency_s": 1.12
+      },
+      {
+        "id": "img_041",
+        "type": "pcb_inspection",
+        "true_class": "missing_component",
+        "predicted_class": "missing_component",
+        "raw_prediction": "missing_component",
+        "correct": true,
+        "latency_s": 1.13
+      },
+      {
+        "id": "img_042",
+        "type": "pcb_inspection",
+        "true_class": "tombstone",
+        "predicted_class": "tombstone",
+        "raw_prediction": "tombstone",
+        "correct": true,
+        "latency_s": 1.23
+      },
+      {
+        "id": "img_043",
+        "type": "pcb_inspection",
+        "true_class": "cold_solder",
+        "predicted_class": "cold_solder",
+        "raw_prediction": "cold_solder",
+        "correct": true,
+        "latency_s": 0.84
+      }
+    ]
+  },
+  "alignment": {
+    "total": 20,
+    "avg_correct_sim": 0.6615,
+    "avg_mismatch_sim": 0.7526,
+    "avg_margin": -0.0911,
+    "ranking_accuracy": 0.3,
+    "details": [
+      {
+        "id": "img_000",
+        "defect_type": "center_cluster",
+        "correct_similarity": 0.7538,
+        "mismatch_similarity": 0.7486,
+        "margin": 0.0052,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_001",
+        "defect_type": "edge_ring",
+        "correct_similarity": 0.7277,
+        "mismatch_similarity": 0.8705,
+        "margin": -0.1427,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_002",
+        "defect_type": "scratch",
+        "correct_similarity": 0.741,
+        "mismatch_similarity": 0.7239,
+        "margin": 0.0172,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_003",
+        "defect_type": "random_scatter",
+        "correct_similarity": 0.7223,
+        "mismatch_similarity": 0.8841,
+        "margin": -0.1618,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_004",
+        "defect_type": "zone_failure",
+        "correct_similarity": 0.7265,
+        "mismatch_similarity": 0.7056,
+        "margin": 0.0209,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_005",
+        "defect_type": "radial_pattern",
+        "correct_similarity": 0.6516,
+        "mismatch_similarity": 0.7243,
+        "margin": -0.0726,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_006",
+        "defect_type": "clean",
+        "correct_similarity": 0.636,
+        "mismatch_similarity": 0.6381,
+        "margin": -0.0021,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_007",
+        "defect_type": "half_moon",
+        "correct_similarity": 0.7097,
+        "mismatch_similarity": 0.8768,
+        "margin": -0.1671,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_008",
+        "defect_type": "center_cluster",
+        "correct_similarity": 0.7602,
+        "mismatch_similarity": 0.6502,
+        "margin": 0.11,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_009",
+        "defect_type": "edge_ring",
+        "correct_similarity": 0.7299,
+        "mismatch_similarity": 0.7027,
+        "margin": 0.0272,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_010",
+        "defect_type": "scratch",
+        "correct_similarity": 0.6214,
+        "mismatch_similarity": 0.7486,
+        "margin": -0.1272,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_011",
+        "defect_type": "random_scatter",
+        "correct_similarity": 0.595,
+        "mismatch_similarity": 0.8704,
+        "margin": -0.2754,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_012",
+        "defect_type": "zone_failure",
+        "correct_similarity": 0.6273,
+        "mismatch_similarity": 0.7263,
+        "margin": -0.0991,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_013",
+        "defect_type": "radial_pattern",
+        "correct_similarity": 0.5651,
+        "mismatch_similarity": 0.8841,
+        "margin": -0.319,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_014",
+        "defect_type": "clean",
+        "correct_similarity": 0.5981,
+        "mismatch_similarity": 0.7057,
+        "margin": -0.1076,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_015",
+        "defect_type": "half_moon",
+        "correct_similarity": 0.544,
+        "mismatch_similarity": 0.7243,
+        "margin": -0.1803,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_016",
+        "defect_type": "center_cluster",
+        "correct_similarity": 0.644,
+        "mismatch_similarity": 0.6381,
+        "margin": 0.0059,
+        "correct_ranking": true
+      },
+      {
+        "id": "img_017",
+        "defect_type": "edge_ring",
+        "correct_similarity": 0.6265,
+        "mismatch_similarity": 0.8768,
+        "margin": -0.2503,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_018",
+        "defect_type": "scratch",
+        "correct_similarity": 0.638,
+        "mismatch_similarity": 0.6502,
+        "margin": -0.0122,
+        "correct_ranking": false
+      },
+      {
+        "id": "img_019",
+        "defect_type": "random_scatter",
+        "correct_similarity": 0.6125,
+        "mismatch_similarity": 0.7027,
+        "margin": -0.0902,
+        "correct_ranking": false
+      }
+    ]
+  },
+  "unseen": {
+    "total": 14,
+    "caption_similarity": 0.7228,
+    "classification_accuracy": 1.0,
+    "details": [
+      {
+        "id": "img_030",
+        "type": "wafer_map",
+        "defect_type": "clean",
+        "caption_similarity": 0.7261,
+        "classification_correct": true,
+        "predicted_class": "clean",
+        "latency_s": 3.25
+      },
+      {
+        "id": "img_031",
+        "type": "wafer_map",
+        "defect_type": "half_moon",
+        "caption_similarity": 0.7294,
+        "classification_correct": true,
+        "predicted_class": "half_moon",
+        "latency_s": 3.18
+      },
+      {
+        "id": "img_032",
+        "type": "wafer_map",
+        "defect_type": "center_cluster",
+        "caption_similarity": 0.8128,
+        "classification_correct": true,
+        "predicted_class": "center_cluster",
+        "latency_s": 2.99
+      },
+      {
+        "id": "img_033",
+        "type": "wafer_map",
+        "defect_type": "edge_ring",
+        "caption_similarity": 0.6959,
+        "classification_correct": true,
+        "predicted_class": "edge_ring",
+        "latency_s": 3.05
+      },
+      {
+        "id": "img_034",
+        "type": "wafer_map",
+        "defect_type": "scratch",
+        "caption_similarity": 0.6208,
+        "classification_correct": true,
+        "predicted_class": "scratch",
+        "latency_s": 3.29
+      },
+      {
+        "id": "img_035",
+        "type": "wafer_map",
+        "defect_type": "random_scatter",
+        "caption_similarity": 0.6834,
+        "classification_correct": true,
+        "predicted_class": "random_scatter",
+        "latency_s": 3.74
+      },
+      {
+        "id": "img_036",
+        "type": "wafer_map",
+        "defect_type": "zone_failure",
+        "caption_similarity": 0.7411,
+        "classification_correct": true,
+        "predicted_class": "zone_failure",
+        "latency_s": 3.26
+      },
+      {
+        "id": "img_037",
+        "type": "wafer_map",
+        "defect_type": "radial_pattern",
+        "caption_similarity": 0.6336,
+        "classification_correct": true,
+        "predicted_class": "radial_pattern",
+        "latency_s": 3.24
+      },
+      {
+        "id": "img_038",
+        "type": "wafer_map",
+        "defect_type": "clean",
+        "caption_similarity": 0.7367,
+        "classification_correct": true,
+        "predicted_class": "clean",
+        "latency_s": 2.56
+      },
+      {
+        "id": "img_039",
+        "type": "wafer_map",
+        "defect_type": "half_moon",
+        "caption_similarity": 0.8098,
+        "classification_correct": true,
+        "predicted_class": "half_moon",
+        "latency_s": 3.68
+      },
+      {
+        "id": "img_048",
+        "type": "pcb_inspection",
+        "defect_type": "tombstone",
+        "caption_similarity": 0.7956,
+        "classification_correct": true,
+        "predicted_class": "tombstone",
+        "latency_s": 2.85
+      },
+      {
+        "id": "img_049",
+        "type": "pcb_inspection",
+        "defect_type": "cold_solder",
+        "caption_similarity": 0.7688,
+        "classification_correct": true,
+        "predicted_class": "cold_solder",
+        "latency_s": 3.06
+      },
+      {
+        "id": "img_050",
+        "type": "pcb_inspection",
+        "defect_type": "trace_crack",
+        "caption_similarity": 0.7611,
+        "classification_correct": true,
+        "predicted_class": "trace_crack",
+        "latency_s": 2.75
+      },
+      {
+        "id": "img_051",
+        "type": "pcb_inspection",
+        "defect_type": "no_defect",
+        "caption_similarity": 0.6046,
+        "classification_correct": true,
+        "predicted_class": "no_defect",
+        "latency_s": 2.88
+      }
+    ]
+  }
+}

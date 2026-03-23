@@ -1,0 +1,778 @@
+[
+  {
+    "id": "img_000",
+    "type": "wafer_map",
+    "filename": "wafer_000_center_cluster.png",
+    "defect_type": "center_cluster",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024000",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 379,
+      "bad_dies": 68,
+      "yield_pct": 84.79
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 84.79% (379/447 dies). FAB-A, Burn-In."
+  },
+  {
+    "id": "img_001",
+    "type": "wafer_map",
+    "filename": "wafer_001_edge_ring.png",
+    "defect_type": "edge_ring",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024001",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 342,
+      "bad_dies": 105,
+      "yield_pct": 76.51
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 76.51%. FAB-C, Incoming Inspection."
+  },
+  {
+    "id": "img_002",
+    "type": "wafer_map",
+    "filename": "wafer_002_scratch.png",
+    "defect_type": "scratch",
+    "product": "Granite-5nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024002",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 425,
+      "bad_dies": 22,
+      "yield_pct": 95.08
+    },
+    "ground_truth_caption": "Wafer map for Granite-5nm displaying a linear scratch defect from mechanical handling damage. Yield: 95.08%. FAB-A, Final Test."
+  },
+  {
+    "id": "img_003",
+    "type": "wafer_map",
+    "filename": "wafer_003_random_scatter.png",
+    "defect_type": "random_scatter",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024003",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 402,
+      "bad_dies": 45,
+      "yield_pct": 89.93
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 89.93%. FAB-B, Burn-In."
+  },
+  {
+    "id": "img_004",
+    "type": "wafer_map",
+    "filename": "wafer_004_zone_failure.png",
+    "defect_type": "zone_failure",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024004",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 394,
+      "bad_dies": 53,
+      "yield_pct": 88.14
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm showing quadrant zone failure from possible reticle damage. Yield: 88.14%. FAB-C, Final Test."
+  },
+  {
+    "id": "img_005",
+    "type": "wafer_map",
+    "filename": "wafer_005_radial_pattern.png",
+    "defect_type": "radial_pattern",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024005",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 428,
+      "bad_dies": 19,
+      "yield_pct": 95.75
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with radial spoke pattern from spin-process issues. Yield: 95.75%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_006",
+    "type": "wafer_map",
+    "filename": "wafer_006_clean.png",
+    "defect_type": "clean",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024006",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 443,
+      "bad_dies": 4,
+      "yield_pct": 99.11
+    },
+    "ground_truth_caption": "Clean wafer map for Strix-14nm with excellent yield and minimal fallout. Yield: 99.11%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_007",
+    "type": "wafer_map",
+    "filename": "wafer_007_half_moon.png",
+    "defect_type": "half_moon",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024007",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 401,
+      "bad_dies": 46,
+      "yield_pct": 89.71
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with half-moon edge defect from partial contaminant exposure. Yield: 89.71%. FAB-C, Incoming Inspection."
+  },
+  {
+    "id": "img_008",
+    "type": "wafer_map",
+    "filename": "wafer_008_center_cluster.png",
+    "defect_type": "center_cluster",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024008",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 373,
+      "bad_dies": 74,
+      "yield_pct": 83.45
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 83.45% (373/447 dies). FAB-C, Burn-In."
+  },
+  {
+    "id": "img_009",
+    "type": "wafer_map",
+    "filename": "wafer_009_edge_ring.png",
+    "defect_type": "edge_ring",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024009",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 348,
+      "bad_dies": 99,
+      "yield_pct": 77.85
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 77.85%. FAB-B, Final Test."
+  },
+  {
+    "id": "img_010",
+    "type": "wafer_map",
+    "filename": "wafer_010_scratch.png",
+    "defect_type": "scratch",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024010",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 421,
+      "bad_dies": 26,
+      "yield_pct": 94.18
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm displaying a linear scratch defect from mechanical handling damage. Yield: 94.18%. FAB-A, Burn-In."
+  },
+  {
+    "id": "img_011",
+    "type": "wafer_map",
+    "filename": "wafer_011_random_scatter.png",
+    "defect_type": "random_scatter",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024011",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 395,
+      "bad_dies": 52,
+      "yield_pct": 88.37
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 88.37%. FAB-C, Final Test."
+  },
+  {
+    "id": "img_012",
+    "type": "wafer_map",
+    "filename": "wafer_012_zone_failure.png",
+    "defect_type": "zone_failure",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024012",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 375,
+      "bad_dies": 72,
+      "yield_pct": 83.89
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm showing quadrant zone failure from possible reticle damage. Yield: 83.89%. FAB-C, Wafer Sort."
+  },
+  {
+    "id": "img_013",
+    "type": "wafer_map",
+    "filename": "wafer_013_radial_pattern.png",
+    "defect_type": "radial_pattern",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024013",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 428,
+      "bad_dies": 19,
+      "yield_pct": 95.75
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with radial spoke pattern from spin-process issues. Yield: 95.75%. FAB-C, Burn-In."
+  },
+  {
+    "id": "img_014",
+    "type": "wafer_map",
+    "filename": "wafer_014_clean.png",
+    "defect_type": "clean",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024014",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 437,
+      "bad_dies": 10,
+      "yield_pct": 97.76
+    },
+    "ground_truth_caption": "Clean wafer map for Strix-14nm with excellent yield and minimal fallout. Yield: 97.76%. FAB-B, Final Test."
+  },
+  {
+    "id": "img_015",
+    "type": "wafer_map",
+    "filename": "wafer_015_half_moon.png",
+    "defect_type": "half_moon",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024015",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 389,
+      "bad_dies": 58,
+      "yield_pct": 87.02
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm with half-moon edge defect from partial contaminant exposure. Yield: 87.02%. FAB-C, Burn-In."
+  },
+  {
+    "id": "img_016",
+    "type": "wafer_map",
+    "filename": "wafer_016_center_cluster.png",
+    "defect_type": "center_cluster",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024016",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 383,
+      "bad_dies": 64,
+      "yield_pct": 85.68
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 85.68% (383/447 dies). FAB-B, Final Test."
+  },
+  {
+    "id": "img_017",
+    "type": "wafer_map",
+    "filename": "wafer_017_edge_ring.png",
+    "defect_type": "edge_ring",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Burn-In",
+    "wafer_id": "WFR-2024017",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 343,
+      "bad_dies": 104,
+      "yield_pct": 76.73
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 76.73%. FAB-B, Burn-In."
+  },
+  {
+    "id": "img_018",
+    "type": "wafer_map",
+    "filename": "wafer_018_scratch.png",
+    "defect_type": "scratch",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024018",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 426,
+      "bad_dies": 21,
+      "yield_pct": 95.3
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm displaying a linear scratch defect from mechanical handling damage. Yield: 95.3%. FAB-A, Wafer Sort."
+  },
+  {
+    "id": "img_019",
+    "type": "wafer_map",
+    "filename": "wafer_019_random_scatter.png",
+    "defect_type": "random_scatter",
+    "product": "Granite-5nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024019",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 392,
+      "bad_dies": 55,
+      "yield_pct": 87.7
+    },
+    "ground_truth_caption": "Wafer map for Granite-5nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 87.7%. FAB-C, Wafer Sort."
+  },
+  {
+    "id": "img_020",
+    "type": "wafer_map",
+    "filename": "wafer_020_zone_failure.png",
+    "defect_type": "zone_failure",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024020",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 373,
+      "bad_dies": 74,
+      "yield_pct": 83.45
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm showing quadrant zone failure from possible reticle damage. Yield: 83.45%. FAB-B, Wafer Sort."
+  },
+  {
+    "id": "img_021",
+    "type": "wafer_map",
+    "filename": "wafer_021_radial_pattern.png",
+    "defect_type": "radial_pattern",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024021",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 428,
+      "bad_dies": 19,
+      "yield_pct": 95.75
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm with radial spoke pattern from spin-process issues. Yield: 95.75%. FAB-B, Incoming Inspection."
+  },
+  {
+    "id": "img_022",
+    "type": "wafer_map",
+    "filename": "wafer_022_clean.png",
+    "defect_type": "clean",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024022",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 435,
+      "bad_dies": 12,
+      "yield_pct": 97.32
+    },
+    "ground_truth_caption": "Clean wafer map for Phoenix-7nm with excellent yield and minimal fallout. Yield: 97.32%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_023",
+    "type": "wafer_map",
+    "filename": "wafer_023_half_moon.png",
+    "defect_type": "half_moon",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024023",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 402,
+      "bad_dies": 45,
+      "yield_pct": 89.93
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm with half-moon edge defect from partial contaminant exposure. Yield: 89.93%. FAB-A, Wafer Sort."
+  },
+  {
+    "id": "img_024",
+    "type": "wafer_map",
+    "filename": "wafer_024_center_cluster.png",
+    "defect_type": "center_cluster",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024024",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 382,
+      "bad_dies": 65,
+      "yield_pct": 85.46
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 85.46% (382/447 dies). FAB-C, Final Test."
+  },
+  {
+    "id": "img_025",
+    "type": "wafer_map",
+    "filename": "wafer_025_edge_ring.png",
+    "defect_type": "edge_ring",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024025",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 356,
+      "bad_dies": 91,
+      "yield_pct": 79.64
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 79.64%. FAB-C, Final Test."
+  },
+  {
+    "id": "img_026",
+    "type": "wafer_map",
+    "filename": "wafer_026_scratch.png",
+    "defect_type": "scratch",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024026",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 423,
+      "bad_dies": 24,
+      "yield_pct": 94.63
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm displaying a linear scratch defect from mechanical handling damage. Yield: 94.63%. FAB-A, Wafer Sort."
+  },
+  {
+    "id": "img_027",
+    "type": "wafer_map",
+    "filename": "wafer_027_random_scatter.png",
+    "defect_type": "random_scatter",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024027",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 395,
+      "bad_dies": 52,
+      "yield_pct": 88.37
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 88.37%. FAB-C, Wafer Sort."
+  },
+  {
+    "id": "img_028",
+    "type": "wafer_map",
+    "filename": "wafer_028_zone_failure.png",
+    "defect_type": "zone_failure",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024028",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 377,
+      "bad_dies": 70,
+      "yield_pct": 84.34
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm showing quadrant zone failure from possible reticle damage. Yield: 84.34%. FAB-A, Final Test."
+  },
+  {
+    "id": "img_029",
+    "type": "wafer_map",
+    "filename": "wafer_029_radial_pattern.png",
+    "defect_type": "radial_pattern",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024029",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 423,
+      "bad_dies": 24,
+      "yield_pct": 94.63
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with radial spoke pattern from spin-process issues. Yield: 94.63%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_030",
+    "type": "wafer_map",
+    "filename": "wafer_030_clean.png",
+    "defect_type": "clean",
+    "product": "Granite-5nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024030",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 441,
+      "bad_dies": 6,
+      "yield_pct": 98.66
+    },
+    "ground_truth_caption": "Clean wafer map for Granite-5nm with excellent yield and minimal fallout. Yield: 98.66%. FAB-A, Final Test."
+  },
+  {
+    "id": "img_031",
+    "type": "wafer_map",
+    "filename": "wafer_031_half_moon.png",
+    "defect_type": "half_moon",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024031",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 391,
+      "bad_dies": 56,
+      "yield_pct": 87.47
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm with half-moon edge defect from partial contaminant exposure. Yield: 87.47%. FAB-B, Wafer Sort."
+  },
+  {
+    "id": "img_032",
+    "type": "wafer_map",
+    "filename": "wafer_032_center_cluster.png",
+    "defect_type": "center_cluster",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024032",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 379,
+      "bad_dies": 68,
+      "yield_pct": 84.79
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm showing a center cluster defect pattern. Defective dies concentrated at center, indicating potential photolithography focus issues. Yield: 84.79% (379/447 dies). FAB-C, Wafer Sort."
+  },
+  {
+    "id": "img_033",
+    "type": "wafer_map",
+    "filename": "wafer_033_edge_ring.png",
+    "defect_type": "edge_ring",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024033",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 351,
+      "bad_dies": 96,
+      "yield_pct": 78.52
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm with edge ring defect pattern. Failing dies along wafer periphery suggesting edge contamination. Yield: 78.52%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_034",
+    "type": "wafer_map",
+    "filename": "wafer_034_scratch.png",
+    "defect_type": "scratch",
+    "product": "Hawk-5nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024034",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 421,
+      "bad_dies": 26,
+      "yield_pct": 94.18
+    },
+    "ground_truth_caption": "Wafer map for Hawk-5nm displaying a linear scratch defect from mechanical handling damage. Yield: 94.18%. FAB-B, Final Test."
+  },
+  {
+    "id": "img_035",
+    "type": "wafer_map",
+    "filename": "wafer_035_random_scatter.png",
+    "defect_type": "random_scatter",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-A",
+    "test_stage": "Incoming Inspection",
+    "wafer_id": "WFR-2024035",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 388,
+      "bad_dies": 59,
+      "yield_pct": 86.8
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with random scatter \u2014 defects distributed uniformly suggesting particle contamination. Yield: 86.8%. FAB-A, Incoming Inspection."
+  },
+  {
+    "id": "img_036",
+    "type": "wafer_map",
+    "filename": "wafer_036_zone_failure.png",
+    "defect_type": "zone_failure",
+    "product": "Phoenix-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Wafer Sort",
+    "wafer_id": "WFR-2024036",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 374,
+      "bad_dies": 73,
+      "yield_pct": 83.67
+    },
+    "ground_truth_caption": "Wafer map for Phoenix-7nm showing quadrant zone failure from possible reticle damage. Yield: 83.67%. FAB-C, Wafer Sort."
+  },
+  {
+    "id": "img_037",
+    "type": "wafer_map",
+    "filename": "wafer_037_radial_pattern.png",
+    "defect_type": "radial_pattern",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024037",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 425,
+      "bad_dies": 22,
+      "yield_pct": 95.08
+    },
+    "ground_truth_caption": "Wafer map for Rembrandt-7nm with radial spoke pattern from spin-process issues. Yield: 95.08%. FAB-C, Final Test."
+  },
+  {
+    "id": "img_038",
+    "type": "wafer_map",
+    "filename": "wafer_038_clean.png",
+    "defect_type": "clean",
+    "product": "Rembrandt-7nm",
+    "fab_line": "FAB-C",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024038",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 435,
+      "bad_dies": 12,
+      "yield_pct": 97.32
+    },
+    "ground_truth_caption": "Clean wafer map for Rembrandt-7nm with excellent yield and minimal fallout. Yield: 97.32%. FAB-C, Final Test."
+  },
+  {
+    "id": "img_039",
+    "type": "wafer_map",
+    "filename": "wafer_039_half_moon.png",
+    "defect_type": "half_moon",
+    "product": "Strix-14nm",
+    "fab_line": "FAB-B",
+    "test_stage": "Final Test",
+    "wafer_id": "WFR-2024039",
+    "stats": {
+      "total_dies": 447,
+      "good_dies": 396,
+      "bad_dies": 51,
+      "yield_pct": 88.59
+    },
+    "ground_truth_caption": "Wafer map for Strix-14nm with half-moon edge defect from partial contaminant exposure. Yield: 88.59%. FAB-B, Final Test."
+  },
+  {
+    "id": "img_040",
+    "type": "pcb_inspection",
+    "filename": "pcb_000_solder_bridge.png",
+    "defect_type": "solder_bridge",
+    "product": "Board-RevC",
+    "ground_truth_caption": "PCB inspection showing a solder bridge defect \u2014 two adjacent pads connected by excess solder creating an unintended short circuit, typically from excessive solder paste or insufficient pad spacing."
+  },
+  {
+    "id": "img_041",
+    "type": "pcb_inspection",
+    "filename": "pcb_001_missing_component.png",
+    "defect_type": "missing_component",
+    "product": "Board-RevB",
+    "ground_truth_caption": "PCB inspection with a missing component \u2014 an SMD footprint is empty where a part should be, indicating pick-and-place failure or component reel exhaustion."
+  },
+  {
+    "id": "img_042",
+    "type": "pcb_inspection",
+    "filename": "pcb_002_tombstone.png",
+    "defect_type": "tombstone",
+    "product": "Board-RevB",
+    "ground_truth_caption": "PCB inspection showing a tombstoned component \u2014 one end of an SMD part lifted off the pad during reflow, caused by uneven thermal profiles or pad size mismatch."
+  },
+  {
+    "id": "img_043",
+    "type": "pcb_inspection",
+    "filename": "pcb_003_cold_solder.png",
+    "defect_type": "cold_solder",
+    "product": "Board-RevB",
+    "ground_truth_caption": "PCB inspection with a cold solder joint \u2014 the connection appears dull and grainy rather than smooth, indicating insufficient heat during soldering."
+  },
+  {
+    "id": "img_044",
+    "type": "pcb_inspection",
+    "filename": "pcb_004_trace_crack.png",
+    "defect_type": "trace_crack",
+    "product": "Board-RevC",
+    "ground_truth_caption": "PCB inspection showing a trace crack \u2014 a copper trace is broken with a visible gap, caused by mechanical stress or thermal cycling."
+  },
+  {
+    "id": "img_045",
+    "type": "pcb_inspection",
+    "filename": "pcb_005_no_defect.png",
+    "defect_type": "no_defect",
+    "product": "Board-RevA",
+    "ground_truth_caption": "PCB inspection showing a clean board \u2014 all components properly placed, solder joints smooth, traces intact. Board passes visual inspection."
+  },
+  {
+    "id": "img_046",
+    "type": "pcb_inspection",
+    "filename": "pcb_006_solder_bridge.png",
+    "defect_type": "solder_bridge",
+    "product": "Board-RevC",
+    "ground_truth_caption": "PCB inspection showing a solder bridge defect \u2014 two adjacent pads connected by excess solder creating an unintended short circuit, typically from excessive solder paste or insufficient pad spacing."
+  },
+  {
+    "id": "img_047",
+    "type": "pcb_inspection",
+    "filename": "pcb_007_missing_component.png",
+    "defect_type": "missing_component",
+    "product": "Board-RevC",
+    "ground_truth_caption": "PCB inspection with a missing component \u2014 an SMD footprint is empty where a part should be, indicating pick-and-place failure or component reel exhaustion."
+  },
+  {
+    "id": "img_048",
+    "type": "pcb_inspection",
+    "filename": "pcb_008_tombstone.png",
+    "defect_type": "tombstone",
+    "product": "Board-RevA",
+    "ground_truth_caption": "PCB inspection showing a tombstoned component \u2014 one end of an SMD part lifted off the pad during reflow, caused by uneven thermal profiles or pad size mismatch."
+  },
+  {
+    "id": "img_049",
+    "type": "pcb_inspection",
+    "filename": "pcb_009_cold_solder.png",
+    "defect_type": "cold_solder",
+    "product": "Board-RevB",
+    "ground_truth_caption": "PCB inspection with a cold solder joint \u2014 the connection appears dull and grainy rather than smooth, indicating insufficient heat during soldering."
+  },
+  {
+    "id": "img_050",
+    "type": "pcb_inspection",
+    "filename": "pcb_010_trace_crack.png",
+    "defect_type": "trace_crack",
+    "product": "Board-RevC",
+    "ground_truth_caption": "PCB inspection showing a trace crack \u2014 a copper trace is broken with a visible gap, caused by mechanical stress or thermal cycling."
+  },
+  {
+    "id": "img_051",
+    "type": "pcb_inspection",
+    "filename": "pcb_011_no_defect.png",
+    "defect_type": "no_defect",
+    "product": "Board-RevA",
+    "ground_truth_caption": "PCB inspection showing a clean board \u2014 all components properly placed, solder joints smooth, traces intact. Board passes visual inspection."
+  }
+]

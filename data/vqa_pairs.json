@@ -1,0 +1,530 @@
+[
+  {
+    "image_id": "img_000",
+    "filename": "wafer_000_center_cluster.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a center cluster defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 84.79% (379 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Photolithography focus issues or CMP non-uniformity at wafer center."
+      }
+    ]
+  },
+  {
+    "image_id": "img_001",
+    "filename": "wafer_001_edge_ring.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a edge ring defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 76.51% (342 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Edge exclusion zone contamination or spin-coat thickness variation."
+      }
+    ]
+  },
+  {
+    "image_id": "img_002",
+    "filename": "wafer_002_scratch.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a scratch defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 95.08% (425 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Mechanical damage during wafer handling or transport robot misalignment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_003",
+    "filename": "wafer_003_random_scatter.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a random scatter defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 89.93% (402 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Particle contamination in cleanroom environment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_004",
+    "filename": "wafer_004_zone_failure.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a zone failure defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 88.14% (394 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Reticle damage, stepper alignment failure, or localized equipment malfunction."
+      }
+    ]
+  },
+  {
+    "image_id": "img_005",
+    "filename": "wafer_005_radial_pattern.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a radial pattern defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 95.75% (428 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Spin-process issues or chuck contamination with rotational symmetry."
+      }
+    ]
+  },
+  {
+    "image_id": "img_006",
+    "filename": "wafer_006_clean.png",
+    "questions": [
+      {
+        "question": "Does this wafer have any defects?",
+        "answer": "No, this is a clean wafer with minimal defect fallout."
+      },
+      {
+        "question": "What is the approximate yield?",
+        "answer": "The yield is approximately 99.11%."
+      }
+    ]
+  },
+  {
+    "image_id": "img_007",
+    "filename": "wafer_007_half_moon.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a half moon defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 89.71% (401 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Partial wafer exposure to contaminant or edge chipping."
+      }
+    ]
+  },
+  {
+    "image_id": "img_008",
+    "filename": "wafer_008_center_cluster.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a center cluster defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 83.45% (373 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Photolithography focus issues or CMP non-uniformity at wafer center."
+      }
+    ]
+  },
+  {
+    "image_id": "img_009",
+    "filename": "wafer_009_edge_ring.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a edge ring defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 77.85% (348 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Edge exclusion zone contamination or spin-coat thickness variation."
+      }
+    ]
+  },
+  {
+    "image_id": "img_010",
+    "filename": "wafer_010_scratch.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a scratch defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 94.18% (421 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Mechanical damage during wafer handling or transport robot misalignment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_011",
+    "filename": "wafer_011_random_scatter.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a random scatter defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 88.37% (395 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Particle contamination in cleanroom environment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_012",
+    "filename": "wafer_012_zone_failure.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a zone failure defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 83.89% (375 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Reticle damage, stepper alignment failure, or localized equipment malfunction."
+      }
+    ]
+  },
+  {
+    "image_id": "img_013",
+    "filename": "wafer_013_radial_pattern.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a radial pattern defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 95.75% (428 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Spin-process issues or chuck contamination with rotational symmetry."
+      }
+    ]
+  },
+  {
+    "image_id": "img_014",
+    "filename": "wafer_014_clean.png",
+    "questions": [
+      {
+        "question": "Does this wafer have any defects?",
+        "answer": "No, this is a clean wafer with minimal defect fallout."
+      },
+      {
+        "question": "What is the approximate yield?",
+        "answer": "The yield is approximately 97.76%."
+      }
+    ]
+  },
+  {
+    "image_id": "img_015",
+    "filename": "wafer_015_half_moon.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a half moon defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 87.02% (389 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Partial wafer exposure to contaminant or edge chipping."
+      }
+    ]
+  },
+  {
+    "image_id": "img_016",
+    "filename": "wafer_016_center_cluster.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a center cluster defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 85.68% (383 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Photolithography focus issues or CMP non-uniformity at wafer center."
+      }
+    ]
+  },
+  {
+    "image_id": "img_017",
+    "filename": "wafer_017_edge_ring.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a edge ring defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 76.73% (343 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Edge exclusion zone contamination or spin-coat thickness variation."
+      }
+    ]
+  },
+  {
+    "image_id": "img_018",
+    "filename": "wafer_018_scratch.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a scratch defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 95.3% (426 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Mechanical damage during wafer handling or transport robot misalignment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_019",
+    "filename": "wafer_019_random_scatter.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a random scatter defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 87.7% (392 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Particle contamination in cleanroom environment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_020",
+    "filename": "wafer_020_zone_failure.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a zone failure defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 83.45% (373 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Reticle damage, stepper alignment failure, or localized equipment malfunction."
+      }
+    ]
+  },
+  {
+    "image_id": "img_021",
+    "filename": "wafer_021_radial_pattern.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a radial pattern defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 95.75% (428 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Spin-process issues or chuck contamination with rotational symmetry."
+      }
+    ]
+  },
+  {
+    "image_id": "img_022",
+    "filename": "wafer_022_clean.png",
+    "questions": [
+      {
+        "question": "Does this wafer have any defects?",
+        "answer": "No, this is a clean wafer with minimal defect fallout."
+      },
+      {
+        "question": "What is the approximate yield?",
+        "answer": "The yield is approximately 97.32%."
+      }
+    ]
+  },
+  {
+    "image_id": "img_023",
+    "filename": "wafer_023_half_moon.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a half moon defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 89.93% (402 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Partial wafer exposure to contaminant or edge chipping."
+      }
+    ]
+  },
+  {
+    "image_id": "img_024",
+    "filename": "wafer_024_center_cluster.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a center cluster defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 85.46% (382 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Photolithography focus issues or CMP non-uniformity at wafer center."
+      }
+    ]
+  },
+  {
+    "image_id": "img_025",
+    "filename": "wafer_025_edge_ring.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a edge ring defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 79.64% (356 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Edge exclusion zone contamination or spin-coat thickness variation."
+      }
+    ]
+  },
+  {
+    "image_id": "img_026",
+    "filename": "wafer_026_scratch.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a scratch defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 94.63% (423 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Mechanical damage during wafer handling or transport robot misalignment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_027",
+    "filename": "wafer_027_random_scatter.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a random scatter defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 88.37% (395 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Particle contamination in cleanroom environment."
+      }
+    ]
+  },
+  {
+    "image_id": "img_028",
+    "filename": "wafer_028_zone_failure.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a zone failure defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 84.34% (377 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Reticle damage, stepper alignment failure, or localized equipment malfunction."
+      }
+    ]
+  },
+  {
+    "image_id": "img_029",
+    "filename": "wafer_029_radial_pattern.png",
+    "questions": [
+      {
+        "question": "What type of defect pattern is visible on this wafer?",
+        "answer": "The wafer shows a radial pattern defect pattern."
+      },
+      {
+        "question": "What is the yield of this wafer?",
+        "answer": "The yield is 94.63% (423 good out of 447 total dies)."
+      },
+      {
+        "question": "What could be the root cause of this defect?",
+        "answer": "Spin-process issues or chuck contamination with rotational symmetry."
+      }
+    ]
+  }
+]
